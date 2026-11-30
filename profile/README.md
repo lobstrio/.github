@@ -134,9 +134,12 @@ booking/hotels/get
 booking/hotels/search
 booking/reviews/list
 
+expedia/reviews/list
+
 facebook_marketplace/conversations/list
 facebook_marketplace/listings/get
 facebook_marketplace/listings/search
+facebook_marketplace/messages/list
 facebook_marketplace/reviews/list
 facebook_marketplace/sellers/get
 
@@ -158,6 +161,8 @@ leboncoin/listings/check
 leboncoin/listings/get
 leboncoin/listings/search
 leboncoin/phones/get
+
+pinterest/pins/search
 
 realtor/listings/get
 realtor/listings/search
