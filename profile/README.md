@@ -130,6 +130,9 @@ airbnb/homes/get
 airbnb/homes/search
 airbnb/reviews/list
 
+bienici/listings/get
+bienici/listings/search
+
 booking/hotels/get
 booking/hotels/search
 booking/reviews/list
@@ -180,6 +183,9 @@ sales_navigator/leads/search
 
 seloger/listings/get
 seloger/listings/search
+
+stackoverflow/questions/get
+stackoverflow/questions/search
 
 tripadvisor/reviews/list
 
