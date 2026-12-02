@@ -140,11 +140,13 @@ facebook_marketplace/conversations/list
 facebook_marketplace/listings/get
 facebook_marketplace/listings/search
 facebook_marketplace/messages/list
+facebook_marketplace/messages/send
 facebook_marketplace/reviews/list
 facebook_marketplace/sellers/get
 
 google_lens/matches/search
 
+google_maps/photos/list
 google_maps/places/get
 google_maps/places/search
 google_maps/reviews/list
@@ -157,11 +159,15 @@ lacentrale/listings/check
 lacentrale/listings/get
 lacentrale/listings/search
 
+leboncoin/conversations/list
 leboncoin/listings/check
 leboncoin/listings/get
 leboncoin/listings/search
+leboncoin/messages/list
+leboncoin/messages/send
 leboncoin/phones/get
 
+pinterest/pins/get
 pinterest/pins/search
 
 realtor/listings/get
