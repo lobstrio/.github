@@ -202,6 +202,14 @@ x/tweets/list
 x/tweets/search
 
 yelp/reviews/list
+
+youtube/channels/get
+youtube/channels/search
+youtube/comments/list
+youtube/transcripts/get
+youtube/videos/get
+youtube/videos/list
+youtube/videos/search
 ```
 <!-- catalog:end -->
 
