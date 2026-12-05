@@ -158,6 +158,9 @@ google_news/articles/search
 
 google_shopping/products/search
 
+idealista/listings/get
+idealista/listings/search
+
 lacentrale/listings/check
 lacentrale/listings/get
 lacentrale/listings/search
