@@ -173,6 +173,9 @@ leboncoin/messages/list
 leboncoin/messages/send
 leboncoin/phones/get
 
+linkedin/jobs/get
+linkedin/jobs/search
+
 pinterest/pins/get
 pinterest/pins/search
 
@@ -204,6 +207,10 @@ x/tweets/get
 x/tweets/list
 x/tweets/search
 
+yelp/businesses/get
+yelp/businesses/search
+yelp/photos/list
+yelp/questions/list
 yelp/reviews/list
 
 youtube/channels/get
