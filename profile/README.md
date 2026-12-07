@@ -203,6 +203,7 @@ x/following/list
 x/profiles/get
 x/replies/list
 x/timeline/list
+x/tweets/delete
 x/tweets/get
 x/tweets/list
 x/tweets/search
@@ -220,6 +221,9 @@ youtube/transcripts/get
 youtube/videos/get
 youtube/videos/list
 youtube/videos/search
+
+zillow/homes/get
+zillow/homes/search
 ```
 <!-- catalog:end -->
 
