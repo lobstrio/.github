@@ -179,6 +179,10 @@ linkedin/jobs/search
 pinterest/pins/get
 pinterest/pins/search
 
+product_hunt/launches/get
+product_hunt/launches/list
+product_hunt/products/get
+
 realtor/listings/get
 realtor/listings/search
 
