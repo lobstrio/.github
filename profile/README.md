@@ -175,10 +175,12 @@ leboncoin/phones/get
 
 linkedin/jobs/get
 linkedin/jobs/search
+linkedin/profiles/search
 
 pinterest/pins/get
 pinterest/pins/search
 
+product_hunt/comments/list
 product_hunt/launches/get
 product_hunt/launches/list
 product_hunt/products/get
@@ -214,6 +216,7 @@ x/tweets/search
 
 yelp/businesses/get
 yelp/businesses/search
+yelp/categories/list
 yelp/photos/list
 yelp/questions/list
 yelp/reviews/list
