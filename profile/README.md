@@ -173,6 +173,8 @@ leboncoin/messages/list
 leboncoin/messages/send
 leboncoin/phones/get
 
+linkedin/companies/get
+linkedin/companies/search
 linkedin/jobs/get
 linkedin/jobs/search
 linkedin/profiles/search
