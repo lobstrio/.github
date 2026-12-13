@@ -173,11 +173,15 @@ leboncoin/messages/list
 leboncoin/messages/send
 leboncoin/phones/get
 
+linkedin/comments/list
 linkedin/companies/get
 linkedin/companies/search
 linkedin/jobs/get
 linkedin/jobs/search
+linkedin/posts/list
+linkedin/profiles/get
 linkedin/profiles/search
+linkedin/reactions/list
 
 pinterest/pins/get
 pinterest/pins/search
