@@ -176,8 +176,12 @@ leboncoin/phones/get
 linkedin/comments/list
 linkedin/companies/get
 linkedin/companies/search
+linkedin/conversations/list
+linkedin/invitations/send
 linkedin/jobs/get
 linkedin/jobs/search
+linkedin/messages/list
+linkedin/messages/send
 linkedin/posts/list
 linkedin/profiles/get
 linkedin/profiles/search
@@ -206,6 +210,12 @@ stackoverflow/questions/get
 stackoverflow/questions/search
 
 tripadvisor/reviews/list
+
+vinted/items/get
+vinted/items/list
+vinted/items/search
+vinted/members/get
+vinted/reviews/list
 
 websites/contacts/get
 
