@@ -147,6 +147,8 @@ facebook_marketplace/messages/send
 facebook_marketplace/reviews/list
 facebook_marketplace/sellers/get
 
+google_flights/flights/search
+
 google_lens/matches/search
 
 google_maps/photos/list
