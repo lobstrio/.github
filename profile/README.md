@@ -188,6 +188,7 @@ linkedin/profiles/search
 linkedin/reactions/list
 
 pinterest/pins/get
+pinterest/pins/list
 pinterest/pins/search
 
 product_hunt/comments/list
@@ -197,6 +198,12 @@ product_hunt/products/get
 
 realtor/listings/get
 realtor/listings/search
+
+reddit/comments/list
+reddit/posts/get
+reddit/posts/list
+reddit/posts/search
+reddit/subreddits/search
 
 sales_navigator/companies/get
 sales_navigator/companies/search
