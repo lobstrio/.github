@@ -130,6 +130,11 @@ airbnb/homes/get
 airbnb/homes/search
 airbnb/reviews/list
 
+amazon/offers/list
+amazon/products/get
+amazon/products/search
+amazon/reviews/list
+
 bienici/listings/get
 bienici/listings/search
 
