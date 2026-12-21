@@ -225,6 +225,8 @@ stackoverflow/questions/search
 
 tripadvisor/reviews/list
 
+trustpilot/reviews/list
+
 vinted/items/get
 vinted/items/list
 vinted/items/search
