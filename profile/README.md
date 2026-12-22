@@ -142,6 +142,7 @@ booking/hotels/get
 booking/hotels/search
 booking/reviews/list
 
+expedia/hotels/search
 expedia/reviews/list
 
 facebook_marketplace/conversations/list
@@ -153,6 +154,7 @@ facebook_marketplace/reviews/list
 facebook_marketplace/sellers/get
 
 google_flights/flights/search
+google_flights/offers/list
 
 google_lens/matches/search
 
@@ -190,6 +192,7 @@ linkedin/jobs/search
 linkedin/messages/list
 linkedin/messages/send
 linkedin/posts/list
+linkedin/posts/search
 linkedin/profiles/get
 linkedin/profiles/search
 linkedin/reactions/list
