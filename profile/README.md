@@ -142,6 +142,11 @@ booking/hotels/get
 booking/hotels/search
 booking/reviews/list
 
+ebay/listings/get
+ebay/listings/search
+ebay/reviews/list
+ebay/sellers/get
+
 expedia/hotels/search
 expedia/reviews/list
 
@@ -213,6 +218,7 @@ reddit/comments/list
 reddit/posts/get
 reddit/posts/list
 reddit/posts/search
+reddit/subreddits/get
 reddit/subreddits/search
 
 sales_navigator/companies/get
