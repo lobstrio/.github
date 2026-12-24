@@ -172,8 +172,12 @@ google_news/articles/search
 
 google_shopping/products/search
 
+google_trends/trends/list
+
 idealista/listings/get
 idealista/listings/search
+
+instagram/profiles/get
 
 lacentrale/listings/check
 lacentrale/listings/get
