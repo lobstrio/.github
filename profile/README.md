@@ -177,7 +177,12 @@ google_trends/trends/list
 idealista/listings/get
 idealista/listings/search
 
+instagram/comments/list
+instagram/posts/get
+instagram/posts/list
+instagram/posts/search
 instagram/profiles/get
+instagram/reels/list
 
 lacentrale/listings/check
 lacentrale/listings/get
