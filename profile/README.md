@@ -178,11 +178,18 @@ idealista/listings/get
 idealista/listings/search
 
 instagram/comments/list
+instagram/explore/list
+instagram/followers/list
+instagram/following/list
 instagram/posts/get
 instagram/posts/list
 instagram/posts/search
 instagram/profiles/get
+instagram/profiles/search
 instagram/reels/list
+instagram/stories/get
+instagram/stories/list
+instagram/timeline/list
 
 lacentrale/listings/check
 lacentrale/listings/get
@@ -240,6 +247,11 @@ seloger/listings/search
 
 stackoverflow/questions/get
 stackoverflow/questions/search
+
+tiktok/comments/list
+tiktok/profiles/get
+tiktok/transcripts/get
+tiktok/videos/get
 
 tripadvisor/reviews/list
 
