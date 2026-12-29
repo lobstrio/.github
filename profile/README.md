@@ -150,6 +150,13 @@ ebay/sellers/get
 expedia/hotels/search
 expedia/reviews/list
 
+facebook/comments/list
+
+facebook_ads/ads/get
+facebook_ads/ads/search
+
+facebook_groups/posts/list
+
 facebook_marketplace/conversations/list
 facebook_marketplace/listings/get
 facebook_marketplace/listings/search
@@ -157,6 +164,10 @@ facebook_marketplace/messages/list
 facebook_marketplace/messages/send
 facebook_marketplace/reviews/list
 facebook_marketplace/sellers/get
+
+facebook_pages/pages/get
+facebook_pages/posts/list
+facebook_pages/reviews/list
 
 google_flights/flights/search
 google_flights/offers/list
