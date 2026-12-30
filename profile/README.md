@@ -154,6 +154,7 @@ facebook/comments/list
 
 facebook_ads/ads/get
 facebook_ads/ads/search
+facebook_ads/advertisers/search
 
 facebook_groups/posts/list
 
