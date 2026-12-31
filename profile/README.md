@@ -189,6 +189,13 @@ google_trends/trends/list
 idealista/listings/get
 idealista/listings/search
 
+indeed/companies/get
+indeed/jobs/get
+indeed/jobs/search
+indeed/reviews/list
+indeed/salaries/get
+indeed/salaries/list
+
 instagram/comments/list
 instagram/explore/list
 instagram/followers/list
