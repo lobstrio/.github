@@ -141,6 +141,7 @@ bienici/listings/search
 booking/hotels/get
 booking/hotels/search
 booking/reviews/list
+booking/rooms/list
 
 ebay/listings/get
 ebay/listings/search
